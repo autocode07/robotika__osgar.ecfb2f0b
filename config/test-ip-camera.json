@@ -1,0 +1,18 @@
+{
+  "version": 2,
+  "robot": {
+    "modules": {
+      "camera": {
+          "driver": "http",
+          "in": [],
+          "out": ["raw"],
+          "init": {
+              "url": "http://192.168.0.99/img.jpg",
+              "sleep": 0.5,
+              "timeout": 1.0
+          }
+      }
+    },
+    "links": []
+  }
+}
