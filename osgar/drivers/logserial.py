@@ -54,9 +54,6 @@ class LogSerial:
         except BusShutdownException:
             pass
 
-    def request_stop(self):
-        self.bus.shutdown()
-
 
 if __name__ == "__main__":
     import time
